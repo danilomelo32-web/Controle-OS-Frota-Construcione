@@ -1,0 +1,30 @@
+CONTROLE DE O.S. E FROTA — CONSTRUCIONE
+
+Arquivos:
+- index.html: aplicativo web
+- manifest.webmanifest, service-worker.js e ícones: instalação PWA
+- Código.gs: backend Google Apps Script para sincronizar com uma NOVA planilha Google
+
+IMPORTANTE:
+1. O pacote ainda não está conectado à sua planilha. Não publique antes de configurar a URL e o token no index.html.
+2. Crie uma planilha Google nova e copie o ID que aparece entre /d/ e /edit na URL.
+3. No Apps Script, cole Código.gs, preencha SPREADSHEET_ID e APP_TOKEN. Use um token novo e forte, igual ao API_TOKEN no index.html. Não envie o token em mensagens ou fotos.
+4. Implante como Aplicativo da Web, executar como sua conta, acesso: qualquer pessoa. Copie a URL /exec.
+5. No index.html, substitua COLE_A_URL_DO_WEB_APP_AQUI e COLE_O_TOKEN_AQUI.
+6. Faça upload dos cinco arquivos da pasta para a raiz do repositório GitHub Pages (index.html, manifest.webmanifest, service-worker.js, icon-192.png, icon-512.png).
+7. Abra o endereço HTTPS publicado. O app sincroniza os dados com a planilha e mantém cópia local neste aparelho.
+
+Abas criadas automaticamente pelo script:
+- Veículos
+- Ordens de Serviço
+- Histórico
+- Resumo
+- DADOS_APP (oculta, armazenamento técnico JSON)
+
+Faça primeiro um teste com dados fictícios e confira as abas antes de lançar dados reais.
+
+CAMPO ADICIONADO:
+No cadastro de veículo existe agora 'Obra / local onde está em operação'. O campo aparece na lista de veículos e na aba Veículos da planilha.
+
+ATUALIZAÇÃO DE LOCALIZAÇÃO:
+Na tela Veículos, use 'Editar / transferir' para mudar status, obra/local e quilometragem. Cada alteração de localização/status gera uma linha no histórico do veículo.
